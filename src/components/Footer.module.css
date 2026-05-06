@@ -1,0 +1,23 @@
+.footer {
+  border-top: 1px solid var(--border);
+  margin-top: 80px;
+  padding: 28px 0;
+  background: var(--navy-mid);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--gold);
+}
+
+.copy {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
